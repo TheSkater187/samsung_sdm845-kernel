@@ -38,8 +38,9 @@ SCHED_FEAT(STRICT_SKIP_BUDDY, true)
 SCHED_FEAT(CACHE_HOT_BUDDY, true)
 
 /*
- *
- * F**k It. Bring Back Arch Power!!!!!!
+ * Beyond There Be Demons!.....
+ *      +>187~MoD<+
+ *    +~>Arch~Power<~+
  */
 SCHED_FEAT(ARCH_POWER, false)
 
