@@ -638,12 +638,12 @@ static int __init map_entry_trampoline(void)
 	/* Map only the text into the trampoline page table */
 	memset(tramp_pg_dir, 0, PGD_SIZE);
 #ifdef CONFIG_UH_RKP
-	rkp_ro_buf_ready = 0;
+//	rkp_ro_buf_ready = 0;
 #endif
 	__create_pgd_mapping(tramp_pg_dir, pa_start, TRAMP_VALIAS, PAGE_SIZE,
 			     prot, pgd_pgtable_alloc, 0);
 #ifdef CONFIG_UH_RKP
-	rkp_ro_buf_ready = 1;
+//	rkp_ro_buf_ready = 1;
 #endif
 
 	/* Map both the text and data into the kernel page table */
