@@ -54,6 +54,9 @@ static void zram_free_page(struct zram *zram, size_t index);
 static int zram_bvec_read(struct zram *zram, struct bio_vec *bvec,
 				u32 index, int offset, struct bio *bio);
 
+#ifdef CONFIG_ZRAM_ENTROPY
+unsigned long sysctl_zram_entropy_threshold __read_mostly = CONFIG_ZRAM_ENTROPY_THRESHOLD;
+#endif
 
 static int zram_slot_trylock(struct zram *zram, u32 index)
 {
